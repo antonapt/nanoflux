@@ -3,6 +3,9 @@
 DNA methylation ensemble classifier for Oxford Nanopore sequencing data. This python package accompanies the work:
 *"Advancing methylation-based brain tumor classification through Nanopore sequencing data of cerebrospinal fluid-derived cell-free DNA"*  by Julia Freese, Anton Appelt, Laure Ciernik et al.
 
+> [!IMPORTANT]
+> This is a preview version. Download of model weights will be available upon peer-reviewed publication.
+
 ## 📋 Requirements
 
 - **Pixi** (recommended), a cross-platform package manager for the conda ecosystem or a **Conda** distribution of your choice.
